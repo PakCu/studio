@@ -1,0 +1,339 @@
+# 📚 Studio Booking System - Complete File Guide
+
+## 📂 Struktur Folder Lengkap
+
+```
+studio-booking/
+│
+├── index.php
+├── payment.php
+├── callback.php
+├── success.php
+├── failed.php (optional)
+├── database_schema_with_admin.sql
+│
+└── admin/
+    ├── login.php
+    ├── logout.php
+    ├── dashboard.php
+    ├── bookings.php
+    ├── edit_booking.php
+    ├── studios.php
+    └── reports.php
+```
+
+---
+
+## 🎯 Quick Setup Steps
+
+### Step 1: Buat Folder Structure
+```bash
+mkdir studio-booking
+cd studio-booking
+mkdir admin
+```
+
+### Step 2: Download Semua Files
+
+Semua files ada dalam artifacts di sebelah kiri ⬅️
+
+**Root Directory Files:**
+1. ✅ index.php - "Sistem Booking Studio - Landing Page"
+2. ✅ payment.php - "Payment Page - Billplz Integration"
+3. ✅ callback.php - "Billplz Callback Handler"
+4. ✅ success.php - "Success & Failed Pages"
+5. ✅ database_schema_with_admin.sql - "Updated Database Schema with Admin"
+
+**Admin Directory Files:**
+1. ✅ admin/login.php - "admin/login.php"
+2. ✅ admin/logout.php - "admin/logout.php"
+3. ✅ admin/dashboard.php - "Admin Dashboard"
+4. ✅ admin/bookings.php - "Admin Bookings Management"
+5. ✅ admin/edit_booking.php - "admin/edit_booking.php"
+6. ✅ admin/studios.php - "admin/studios.php"
+7. ✅ admin/reports.php - "admin/reports.php"
+
+### Step 3: Import Database
+```bash
+mysql -u root -p < database_schema_with_admin.sql
+```
+
+### Step 4: Configure Database Connection
+
+**Semua files guna connection ni (update jika perlu):**
+```php
+$host = 'localhost';
+$dbname = 'studio_booking';
+$username = 'root';
+$password = '';
+```
+
+### Step 5: Configure Billplz
+
+**Dalam payment.php:**
+```php
+$billplz_api_key = 'YOUR_BILLPLZ_API_KEY';
+$billplz_collection_id = 'YOUR_COLLECTION_ID';
+$billplz_is_sandbox = true;
+```
+
+**Dalam callback.php:**
+```php
+$billplz_x_signature = 'YOUR_X_SIGNATURE_KEY';
+```
+
+### Step 6: Set Permissions
+```bash
+chmod -R 755 studio-booking/
+```
+
+### Step 7: Access System
+
+**User Side:**
+```
+http://localhost/studio-booking/index.php
+```
+
+**Admin Panel:**
+```
+http://localhost/studio-booking/admin/login.php
+```
+
+**Default Admin Login:**
+- Username: `admin`
+- Password: `admin123`
+
+---
+
+## 📋 File Descriptions
+
+### ROOT FILES
+
+#### 1. index.php (Landing Page)
+- Hero section dengan gradient design
+- Display semua studios dalam cards
+- Booking modal dengan time slot selection
+- Real-time availability checking
+- Responsive design
+
+#### 2. payment.php (Payment Page)
+- Customer information form
+- Booking summary display
+- Billplz API integration
+- Redirect to Billplz payment gateway
+
+#### 3. callback.php (Billplz Callback)
+- Handle payment response from Billplz
+- Update booking status
+- Signature verification
+- Redirect to success/failed page
+
+#### 4. success.php (Success Page)
+- Display booking confirmation
+- Show booking details
+- Success animation
+- Email notification notice
+
+#### 5. database_schema_with_admin.sql
+- Tables: studios, bookings, admins
+- Sample data: 6 studios, admin account
+- Indexes for performance
+- Views for reporting
+
+---
+
+### ADMIN FILES
+
+#### 1. admin/login.php
+- Secure login form
+- Password verification
+- Session management
+- Redirect after login
+
+#### 2. admin/logout.php
+- Session destroy
+- Redirect to login
+
+#### 3. admin/dashboard.php
+- Statistics cards (4 metrics)
+- Revenue chart (Chart.js)
+- Recent bookings table
+- Responsive sidebar navigation
+
+#### 4. admin/bookings.php
+- View all bookings
+- Filter by status (All/Pending/Confirmed/Cancelled)
+- Search functionality
+- Approve/Reject buttons
+- Edit booking modal
+- View details modal
+- Delete functionality
+
+#### 5. admin/edit_booking.php
+- Handle booking updates
+- Update status, date, time
+- Redirect back to bookings page
+
+#### 6. admin/studios.php
+- Display all studios in cards
+- Show status (active/inactive)
+- Price and location info
+- Image preview
+
+#### 7. admin/reports.php
+- Studio performance table
+- Monthly bookings statistics
+- Revenue tracking
+- Visual reports
+
+---
+
+## 🔧 Configuration Checklist
+
+- [ ] Apache/Nginx running
+- [ ] MySQL server running
+- [ ] PHP 7.4+ installed
+- [ ] PDO extension enabled
+- [ ] cURL extension enabled (for Billplz)
+- [ ] mod_rewrite enabled (optional)
+- [ ] Database created and imported
+- [ ] Billplz credentials configured
+- [ ] File permissions set
+
+---
+
+## 🎨 Features Summary
+
+### User Features
+✅ Browse studios with images  
+✅ Select date and time  
+✅ Real-time availability check  
+✅ Secure payment via Billplz  
+✅ Email confirmation  
+✅ Booking reference ID  
+
+### Admin Features
+✅ Dashboard with analytics  
+✅ Approve/reject bookings  
+✅ Edit booking details  
+✅ View all bookings  
+✅ Filter and search  
+✅ Studio management  
+✅ Revenue reports  
+✅ Monthly statistics  
+
+---
+
+## 🔐 Security Features
+
+✅ Password hashing (bcrypt)  
+✅ SQL injection protection (PDO)  
+✅ XSS prevention (htmlspecialchars)  
+✅ Session management  
+✅ Admin authentication  
+✅ Billplz signature verification  
+
+---
+
+## 📊 Database Tables
+
+### 1. studios
+- id, name, description, location
+- image, price, status
+- created_at, updated_at
+
+### 2. bookings
+- id, booking_id, studio_id
+- customer details (name, email, phone)
+- booking_date, booking_time, amount
+- status, payment_status
+- billplz_bill_id, transaction_id
+- timestamps
+
+### 3. admins
+- id, username, password
+- name, email, role
+- status, last_login
+- timestamps
+
+---
+
+## 🚀 Testing Guide
+
+### Test User Booking Flow:
+1. Go to index.php
+2. Click "Tempah" on any studio
+3. Select date and time
+4. Click "Semak Ketersediaan & Bayar"
+5. Fill customer details
+6. Click "Teruskan ke Pembayaran"
+7. (Redirects to Billplz)
+
+### Test Admin Panel:
+1. Go to admin/login.php
+2. Login: admin / admin123
+3. Check dashboard statistics
+4. Go to bookings
+5. Approve/reject pending bookings
+6. View reports
+
+---
+
+## 🐛 Troubleshooting
+
+### Database Connection Error
+- Check MySQL is running
+- Verify credentials in PHP files
+- Check database exists
+
+### Billplz Not Working
+- Verify API keys
+- Check callback URL
+- Enable cURL extension
+
+### Admin Can't Login
+- Check admins table exists
+- Verify password hash
+- Clear browser cache
+
+### Page Not Found
+- Check file names match exactly
+- Verify folder structure
+- Check Apache/Nginx config
+
+---
+
+## 📞 Support
+
+Jika ada masalah:
+1. Check error logs (PHP error log)
+2. Verify all files uploaded correctly
+3. Check database connection
+4. Test with sample data
+
+---
+
+## 🎯 Next Steps
+
+1. ✅ Download all files from artifacts
+2. ✅ Setup folder structure
+3. ✅ Import database
+4. ✅ Configure settings
+5. ✅ Test user booking
+6. ✅ Test admin panel
+7. 🚀 Deploy to production
+
+---
+
+## 📝 Notes
+
+- Change default admin password for production
+- Update Billplz to production mode when ready
+- Configure email settings for notifications
+- Add SSL certificate for production
+- Regular database backups
+- Monitor error logs
+
+---
+
+**System Ready! Happy Coding! 🎉**

@@ -1,0 +1,1128 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"table-bo",
+				"table-bordered"
+			],
+			[
+				"sel",
+				"selected"
+			],
+			[
+				"text",
+				"text-muted "
+			],
+			[
+				"pl",
+				"placeholder"
+			],
+			[
+				"ali",
+				"align-middle "
+			],
+			[
+				"sele",
+				"selected"
+			],
+			[
+				"chec",
+				"checked"
+			],
+			[
+				"ch",
+				"checked"
+			],
+			[
+				"bo",
+				"bold"
+			],
+			[
+				"fo",
+				"font-weight"
+			],
+			[
+				"f",
+				"font-weight"
+			],
+			[
+				"pad",
+				"padding"
+			],
+			[
+				"alig",
+				"align-items-center "
+			],
+			[
+				"gamba",
+				"gambarx"
+			],
+			[
+				"Mpm",
+				"Mpmi"
+			],
+			[
+				"Mbp",
+				"MbpjsPurna"
+			],
+			[
+				"Mj",
+				"Mjo"
+			],
+			[
+				"Mdo",
+				"MdOpp"
+			],
+			[
+				"MdP",
+				"MdBpjsPurna"
+			],
+			[
+				"MdO",
+				"MdOutVisa"
+			],
+			[
+				"MdD",
+				"MdDoVisa"
+			],
+			[
+				"Mdc",
+				"MdCv"
+			],
+			[
+				"MdM",
+				"MdDoMcu"
+			],
+			[
+				"Mpass",
+				"MpassportNo"
+			],
+			[
+				"MdB",
+				"MdBpjsPra"
+			],
+			[
+				"MdT",
+				"MdTestCert"
+			],
+			[
+				"se",
+				"selected"
+			],
+			[
+				"user",
+				"userid"
+			],
+			[
+				"User",
+				"UserID"
+			],
+			[
+				"spr-tra",
+				"spr-transaksi.php"
+			],
+			[
+				"sprtran",
+				"sprtrans"
+			],
+			[
+				"usr",
+				"usr-var.php"
+			],
+			[
+				"outp",
+				"output1"
+			],
+			[
+				"Adoc",
+				"AdocName"
+			],
+			[
+				"surv",
+				"surveyForm"
+			],
+			[
+				"we",
+				"weightage"
+			],
+			[
+				"_S",
+				"$_SESSION\tSESSION['…']"
+			],
+			[
+				"sy",
+				"sykt"
+			],
+			[
+				"us",
+				"userid"
+			],
+			[
+				"stat",
+				"statusaudit"
+			],
+			[
+				"ca",
+				"categorycompany"
+			],
+			[
+				"dataJawa",
+				"dataJawapan"
+			],
+			[
+				"o",
+				"other"
+			],
+			[
+				"output",
+				"output2"
+			],
+			[
+				"font",
+				"font-weight"
+			],
+			[
+				"dataJa",
+				"dataJawab"
+			],
+			[
+				"data",
+				"dataJawab"
+			],
+			[
+				"dataS",
+				"dataSoalan"
+			],
+			[
+				"ans",
+				"answer"
+			],
+			[
+				"do",
+				"dokumen"
+			],
+			[
+				"em",
+				"empty"
+			],
+			[
+				"jawa",
+				"jawapan"
+			],
+			[
+				"qus",
+				"questionanswer"
+			],
+			[
+				"fun",
+				"function"
+			],
+			[
+				"ques",
+				"question"
+			],
+			[
+				"Sde",
+				"Sdeclare"
+			],
+			[
+				"Aadd",
+				"AaddBy"
+			],
+			[
+				"U",
+				"Udepartment"
+			],
+			[
+				"ser",
+				"survey_index"
+			],
+			[
+				"opt",
+				"option"
+			],
+			[
+				"al",
+				"align"
+			],
+			[
+				"b4-form",
+				"b4-form-horizontal"
+			],
+			[
+				"QA",
+				"QA8a"
+			],
+			[
+				"incl",
+				"include"
+			],
+			[
+				"margi",
+				"margin-bottom"
+			],
+			[
+				"Esc",
+				"Escale"
+			],
+			[
+				"Epo",
+				"Epoint1"
+			],
+			[
+				"Sdate",
+				"SdateStart"
+			],
+			[
+				"mar",
+				"markah1"
+			],
+			[
+				"align",
+				"align-middle"
+			],
+			[
+				"LUF",
+				"LUFcode"
+			],
+			[
+				"dpe",
+				"dpendapatan"
+			],
+			[
+				"listS",
+				"listSijilKelulusan"
+			],
+			[
+				"sub",
+				"subjek"
+			],
+			[
+				"LUP",
+				"LUPdesc\tabc"
+			],
+			[
+				"LUFD",
+				"LUFID\t(admin_calendar.php)"
+			],
+			[
+				"b",
+				"bold\tfont-weight"
+			],
+			[
+				"out",
+				"output2\tabc"
+			],
+			[
+				"en",
+				"endforeach\tabc"
+			],
+			[
+				"prog",
+				"program2\tabc"
+			],
+			[
+				"Un",
+				"Uname\tabc"
+			],
+			[
+				"status",
+				"statusapplication\tabc"
+			],
+			[
+				"notel",
+				"notelpejabat\t(admin_staff.php)"
+			],
+			[
+				"pentadbr",
+				"pentadbiran\t(sidebar.php)"
+			],
+			[
+				"nokp",
+				"nokplama\tabc"
+			],
+			[
+				"PJJAna",
+				"PJJAname\t(application_personal.php)"
+			],
+			[
+				"list",
+				"listRendahSubjek\tabc"
+			],
+			[
+				"dataC",
+				"dataChild\tabc"
+			],
+			[
+				"fu",
+				"function\t(appAcademic_register.php)"
+			],
+			[
+				"LUG",
+				"LUGtype\tabc"
+			],
+			[
+				"float",
+				"float-right\tabc"
+			],
+			[
+				"int",
+				"internet\tabc"
+			],
+			[
+				"progr",
+				"program2\tabc"
+			],
+			[
+				"Sta",
+				"StaffNo\t(profile_programme.php)"
+			],
+			[
+				"end",
+				"endif\tabc"
+			],
+			[
+				"progrm",
+				"program1\tabc"
+			],
+			[
+				"dataP",
+				"dataPenyelaras\t(coordinator_list.php)"
+			],
+			[
+				"text-",
+				"text-uppercase\tabc"
+			],
+			[
+				"tt",
+				"ttutup\t(application_calendar.php)"
+			],
+			[
+				"Stfa",
+				"StaffNo\tabc"
+			],
+			[
+				"Staf",
+				"StaffNo\tabc"
+			],
+			[
+				"Ar",
+				"ARdesc\tabc"
+			],
+			[
+				"pro",
+				"profil\t(index.php)"
+			],
+			[
+				"form",
+				"form-control-plaintext\tabc"
+			],
+			[
+				"select",
+				"selected\tabc"
+			],
+			[
+				"selec",
+				"selected\tAttr"
+			],
+			[
+				"acti",
+				"active\tabc"
+			],
+			[
+				"ac",
+				"active\tabc"
+			],
+			[
+				"menu",
+				"menu-open\t(status.html)"
+			],
+			[
+				"check",
+				"checkbox\t(advanced.html)"
+			],
+			[
+				"war",
+				"wnegara\tabc"
+			],
+			[
+				"table",
+				"table-striped\tabc"
+			],
+			[
+				"tab",
+				"table-hover\tabc"
+			],
+			[
+				"me",
+				"method\tAttr"
+			],
+			[
+				"floa",
+				"float-right\tabc"
+			],
+			[
+				"b4-fo",
+				"b4-form-login\tForm"
+			],
+			[
+				"flo",
+				"float-right \tBootstrap 4.4"
+			],
+			[
+				"form-control-",
+				"form-control-lg \tBootstrap 4.4"
+			],
+			[
+				"b4-im",
+				"b4-img-responsive\tImage Responsive"
+			],
+			[
+				"font-s",
+				"font-size\tproperty"
+			],
+			[
+				"MII",
+				"MIindicator\tabc"
+			],
+			[
+				"MI",
+				"MIindicator\t(metric_list.php)"
+			],
+			[
+				"listIn",
+				"listIndikator\t(metric_list.php)"
+			],
+			[
+				"is_i",
+				"is_integer"
+			],
+			[
+				"gr",
+				"grafData\tabc"
+			],
+			[
+				"graf",
+				"grafData\tabc"
+			],
+			[
+				"beza",
+				"bezaTahun\tabc"
+			],
+			[
+				"pih",
+				"pilihan\tabc"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 392.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"Package Control: ",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: i",
+				"Package Control: Install Package"
+			],
+			[
+				"Package Control: instal",
+				"Package Control: Install Package"
+			]
+		],
+		"width": 528.0
+	},
+	"console":
+	{
+		"height": 126.0,
+		"history":
+		[
+			"import urllib.request,os; pr='Preferences.sublime-settings'; ip='ignored_packages'; n='Package Control'; s=sublime.load_settings(pr); ig=s.get(ip); ig.append(n); s.set(ip,ig); sublime.save_settings('Preferences.sublime-settings'); pf=n+'.sublime-package'; urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler())); by=urllib.request.urlopen('https://packagecontrol.io/'+pf.replace(' ','%20')).read(); open(os.path.join(sublime.installed_packages_path(),pf),'wb').write(by); ig.remove(n); s.set(ip,ig); sublime.save_settings(pr); print('Package Control: 3.0.0 upgrade successful!')",
+			"import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330c659d4bb41d3bdf022e94cab3cd0'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://sublime.wbond.net/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)"
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/C/laragon/www/studio",
+		"/C/laragon/www/studio/admin"
+	],
+	"file_history":
+	[
+		"/C/laragon/www/studio/Studio Booking.sublime-project",
+		"/C/laragon/www/studio/admin/index.php",
+		"/C/laragon/www/studio/admin/login.php",
+		"/C/laragon/www/studio/index.php",
+		"/C/laragon/www/studio/admin/dashboard.php",
+		"/C/laragon/www/studio/database_scheme_with_admin.sql",
+		"/C/laragon/www/studio/Complete File Stucture Guide",
+		"/C/laragon/www/studio/README.md",
+		"/C/laragon/www/studio/install.sh",
+		"/C/laragon/www/studio/config.php",
+		"/C/laragon/www/studio/SETUP CHECKLIST.md",
+		"/C/laragon/www/studio/QUICK START GUIDE.md",
+		"/C/laragon/www/myself/cpi/proto/sidebar.php",
+		"/C/laragon/www/myself/cpi/views/sidebar.php",
+		"/C/laragon/www/myself/cpi/index.php",
+		"/C/laragon/www/myself/cpi/proto/dat-reg.php",
+		"/C/laragon/www/myself/cpi/views/achive_data.php",
+		"/C/laragon/www/myself/cpi/model/achive_data.php",
+		"/C/laragon/www/myself/cpi/views/footer.php",
+		"/C/laragon/www/myself/cpi/views/modals/achive_data.php",
+		"/C/laragon/tmp/php_errors.log",
+		"/C/laragon/www/myself/cpi/views/register_admin.php",
+		"/C/laragon/www/myself/cpi/model/function.php",
+		"/C/laragon/www/myself/cpi/model/acl.php",
+		"/C/laragon/www/myself/cpi/views/register_kpi.php",
+		"/C/laragon/www/myself/cpi/sftp-config.json",
+		"/C/laragon/www/myself/cpi/model/dbase.php",
+		"/C/laragon/www/myself/cpi/views/info.php",
+		"/C/laragon/www/fl/maid2/model/function.php",
+		"/C/laragon/www/fl/hydrobike/model/function.php",
+		"/C/laragon/www/fl/kajian/model/fungsi.php",
+		"/C/laragon/www/myself/cpi/views/header.php",
+		"/C/laragon/www/myself/anugerah/views/award_ABRK-2b.php",
+		"/C/laragon/www/myself/cpi/info.php",
+		"/C/laragon/www/myself/cpi/dat-reg.php",
+		"/C/laragon/www/myself/cpi/sidebar.php",
+		"/C/laragon/www/myself/jkinduk/model/profile_login.php",
+		"/C/laragon/www/myself/cpi/reg-sahkpi.php",
+		"/C/laragon/www/myself/cpi/reg-pic.php",
+		"/C/laragon/www/myself/cpi/assets/css/custom.css",
+		"/C/laragon/www/myself/cpi/dat-betul.php",
+		"/C/laragon/www/myself/cpi/dat-sahkpi.php",
+		"/C/laragon/www/myself/cpi/admin-tempohnilai.php",
+		"/C/laragon/www/myself/cpi/dat-rca.php",
+		"/C/laragon/www/myself/cpi/dat-sahrca.php",
+		"/C/laragon/www/myself/cpi/dat-sahjqua.php",
+		"/C/laragon/www/myself/cpi/reg-kpilist.php",
+		"/C/laragon/www/myself/cpi/reg-kpi.php",
+		"/C/laragon/www/myself/cpi/footer.php",
+		"/C/laragon/www/myself/cpi/admin-program.php",
+		"/C/laragon/www/myself/cpi/login.php",
+		"/C/laragon/www/myself/cpi/kpi-list.php",
+		"/C/laragon/www/myself/cpi/assets/js/jquery.min.js",
+		"/C/laragon/www/myself/cpi/header.php",
+		"/C/laragon/www/template/Limitless_4_0/template/assets/js/vendor/forms/inputs/imask.min.js",
+		"/C/laragon/www/myself/cpi/template.php",
+		"/C/laragon/www/myself/cpi/assets/css/all.min.css",
+		"/C/laragon/www/myself/cpi/assets/js/app.js",
+		"/C/Users/HCTM 2020/Desktop/treatment_register.php",
+		"/C/laragon/www/myself/cpi/assets/css/styles.min.css",
+		"/C/laragon/www/myself/cpi/assets/css/inter.css",
+		"/C/Users/HCTM 2020/Desktop/example-js.html",
+		"/C/laragon/www/myself/cpi/assets/index.php",
+		"/C/laragon/www/fl/maid2/views/sidebar.php",
+		"/C/laragon/www/fl/maid2/index.php",
+		"/C/laragon/www/fl/maid2/model/dbase.php",
+		"/C/laragon/www/fl/maid2/views/maid_update.php",
+		"/C/laragon/www/fl/maid2/model/maid_update.php",
+		"/C/laragon/www/fl/maid2/model/user_update.php",
+		"/C/laragon/www/fl/maid2/model/maid_registerX.php",
+		"/C/laragon/www/fl/maid2/model/maid_register.php",
+		"/C/laragon/www/fl/maid2/views/user_update.php",
+		"/C/laragon/www/fl/maid2/tmp/mad-update.php",
+		"/C/laragon/www/fl/maid2/views/maid_register.php",
+		"/C/laragon/www/fl/maid2/views/maid_list.php",
+		"/C/laragon/www/fl/maid2/model/maid_list.php",
+		"/C/laragon/www/fl/maid2/model/user_list.php",
+		"/C/laragon/www/fl/maid2/model/old/claim_payment.php",
+		"/C/laragon/www/fl/maid2/model/old/budget_detail.php",
+		"/C/laragon/www/fl/maid2/model/old/panel_detail.php",
+		"/C/laragon/www/fl/maid2/views/user_list.php",
+		"/C/laragon/www/fl/maid2/model/old/budget_register.php",
+		"/C/laragon/www/fl/maid2/views/user_register.php",
+		"/C/laragon/www/fl/maid2/model/old/panel_register.php",
+		"/C/laragon/www/fl/maid2/views/old/panel_register.php",
+		"/C/laragon/www/fl/maid2/views/maid_registerX.php",
+		"/C/laragon/www/fl/maid2/model/maid_variables.php",
+		"/C/laragon/www/fl/maid2/views/maid_variables.php",
+		"/C/laragon/www/fl/maid2/views/sponsor_variables.php",
+		"/C/laragon/www/fl/maid2/views/sponsor_register.php",
+		"/C/laragon/www/fl/maid2/tmp/maid_variables.php",
+		"/C/laragon/www/fl/maid2/model/sponsor_register.php",
+		"/C/laragon/www/fl/maid2/model/sponsor_variables.php",
+		"/C/laragon/www/fl/maid2/tmp/sponsor_register.php",
+		"/C/laragon/www/fl/maid2/views/old/budget_variables.php",
+		"/C/laragon/www/fl/maid2/model/old/budget_variables.php",
+		"/C/laragon/www/fl/maid2/model/user_register.php",
+		"/C/laragon/www/fl/maid2/views/old/claim_list.php",
+		"/C/laragon/www/fl/maid2/views/old/panel_list.php",
+		"/C/laragon/www/fl/maid2/views/profile_update.php",
+		"/C/laragon/www/fl/maid2/views/old/panel_detail.php",
+		"/C/laragon/www/fl/maid2/tmp/usr-update.php",
+		"/C/laragon/www/fl/maid2/model/old/user_update.php",
+		"/C/laragon/www/fl/maid2/views/info.php",
+		"/C/laragon/www/fl/maid2/views/dashboard.php",
+		"/C/laragon/www/fl/maid2/user_register.php",
+		"/C/laragon/www/fl/maid2/views/header.php",
+		"/C/laragon/www/fl/maid2/model/dashboard.php",
+		"/C/laragon/www/fl/maid2/tmp/index.php",
+		"/C/laragon/www/fl/maid2/tmp/siderbar.php",
+		"/C/laragon/www/fl/maid2/model/profile_login.php",
+		"/C/laragon/www/fl/maid2/model/profile_logout.php",
+		"/C/laragon/www/fl/maid2/tmp/header.php",
+		"/C/laragon/www/fl/maid2/model/old/acl.php",
+		"/C/laragon/www/fl/maid2/views/index.php",
+		"/C/laragon/www/fl/maid2/views/footer.php",
+		"/C/laragon/www/fl/maid2/tmp/login.php",
+		"/C/laragon/www/fl/maid2/views/blank.php",
+		"/C/laragon/www/fl/maid2/tmp/footer.php",
+		"/D/Laragon/tmp/php_errors.log",
+		"/C/laragon/www/fl/maid2/siderbar.php",
+		"/D/Laragon/www/fl/maid2/mad-register.php",
+		"/D/Laragon/www/fl/maid2/mad-update.php",
+		"/D/Laragon/www/fl/maid2/login.php",
+		"/D/Laragon/www/fl/maid2/kas-report.php",
+		"/D/Laragon/www/fl/maid2/spr-transreport.php",
+		"/D/Laragon/www/fl/maid2/spr-translist.php",
+		"/D/Laragon/www/fl/maid2/spr-sales.php"
+	],
+	"find":
+	{
+		"height": 28.0
+	},
+	"find_in_files":
+	{
+		"height": 164.0,
+		"where_history":
+		[
+			"C:\\laragon\\www\\myself\\cpi\\model",
+			"C:\\laragon\\www\\myself\\cpi",
+			"D:\\Laragon\\www\\fl\\kajian\\model",
+			"D:\\Laragon\\www\\fl\\kajian\\model\\admin",
+			"D:\\Laragon\\www\\fl\\kajian\\views\\admin",
+			"D:\\Laragon\\www\\fl\\kajian\\views",
+			"D:\\Laragon\\www\\fl\\kajian\\views\\admin",
+			"D:\\Laragon\\www\\fl\\t20,<project filters>"
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"$_SESSION['acl']['program']",
+			"tarikh",
+			"</button></td>",
+			"<button>",
+			"</button></td>",
+			"<button>",
+			"midle",
+			"modal",
+			">Catatan",
+			"Pemuliahan",
+			"input-group",
+			"responsive-width ",
+			"</button></td>",
+			"><button class=\"btn btn-primary btn-sm\" title=\"Kemaskini\" onclick=\"location.href='index.php'\">",
+			":</label>",
+			"mr-",
+			"me-",
+			"favicon",
+			"ph-star",
+			"fs-base",
+			"ph-",
+			"componentToTopButton",
+			"ph-arrow-up",
+			"<i class=\"ph-arrow-up\"></i>",
+			"btn-to-top",
+			"btn-to-top btn-to-top-visible",
+			"demo_config",
+			"ph-",
+			"sidebar-dark",
+			"url(\"",
+			"url(fonts/",
+			"caret",
+			".nav-sidebar .nav-link",
+			"ph-dots-three",
+			"demo_config",
+			"ph-x",
+			"ph-",
+			"value=\"\" ",
+			"value=\"\"",
+			"dataUserdataMaid",
+			"dataUser",
+			" required",
+			" <code>*</code>",
+			" required",
+			"md5",
+			">Upload</label>",
+			"wilayah",
+			"luw",
+			"luwilayah",
+			"LUWaddBy",
+			"LUWeditBy",
+			"LUWdesc",
+			"LUWID",
+			"wilayah",
+			"/>",
+			"info",
+			"<form",
+			"form",
+			"_token",
+			"logout",
+			"$users[",
+			"JO",
+			"textarea",
+			"fit",
+			"mcu",
+			"fit",
+			"it",
+			"SWID",
+			"$sah",
+			"required",
+			"Sila Muatnaik Dokumen",
+			"$soalan",
+			"$row2",
+			"$row",
+			"UID",
+			"Uemail",
+			"UID",
+			"$user",
+			":user",
+			"user",
+			"insert into answer",
+			"inset into answer",
+			"UserID",
+			"UID",
+			"dataJawab(",
+			"dataJawab",
+			"UID",
+			"uid",
+			"dataUser",
+			"script",
+			"AanserOther",
+			"AddOn",
+			"AddOnAddOn",
+			"AddOn",
+			"UID",
+			"$row",
+			"swid",
+			"dataAnswer",
+			"statusanswer",
+			"Uicno",
+			"row",
+			"dataJawapan",
+			"dataJawab",
+			"$row",
+			"tab-content",
+			"Kaji",
+			"responder",
+			"bkajian",
+			"QIS",
+			"staf1",
+			"induk",
+			"ckriteria",
+			"col-sm-6 col-md-4",
+			"col-sm-8",
+			"col-sm-4",
+			"id=\"kajian",
+			"dataKriteria",
+			"survey",
+			"dataSurvey",
+			"survey_question",
+			"answer1002",
+			"equiv",
+			"direct",
+			"src=\"../",
+			"href=\"../assets",
+			"SFID = 1001",
+			"admin",
+			"pengguna"
+		],
+		"highlight": false,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"</td>",
+			"",
+			"</td>",
+			">",
+			"</label>",
+			"far fa-star",
+			"url(\"../fonts/",
+			"url(../fonts/",
+			">Only pdf/jpeg/jpg/png allowed</label>",
+			"lucountry",
+			"LUCaddBy",
+			"LUCeditBy",
+			"LUCdesc",
+			"LUCID",
+			"$user[",
+			"dataSyarikat",
+			"col-12",
+			"col-sm-8 col-md-9",
+			"col-sm-4 col-md-3",
+			"dataSoalan",
+			"dataKriteria",
+			"src=\"",
+			"href=\"assets",
+			"SFID < 9999",
+			"<div class=\"col-sm-6 col-md-8\">",
+			"$db, $i",
+			"&&",
+			"$skor6",
+			"$skor5",
+			"$skor4",
+			"$skor3",
+			"$skor2",
+			"<?php echo number_format($FB1A1).' ('. number_format(($FB1A1/$responder*100), 2).'%)'; ?>",
+			"<?php echo number_format($FB1A2).' ('. number_format(($FB1A2/$responder*100), 2).'%)'; ?>",
+			"<?php echo number_format($FB1A3).' ('. number_format(($FB1A3/$responder*100), 2).'%)'; ?>",
+			"<?php echo number_format($FB1A4).' ('. number_format(($FB1A4/$responder*100), 2).'%)'; ?>",
+			"<?php echo number_format($FB1A5).' ('. number_format(($FB1A5/$responder*100), 2).'%)'; ?>",
+			"index.php?modul=kajian&amp;menu=indeks",
+			"$id",
+			"width: 50%;\n  border: 1px solid #ebe8e6;",
+			"h4",
+			"<div class=\"col-sm-4 col-md-3 mb-3\">",
+			"-success\">",
+			"-succes",
+			"-danger",
+			"danger-",
+			"form-check-input negeri\"",
+			"shadow-lg",
+			"shadow-sm",
+			"shadow-none",
+			"'] : ''); ?>\" type=\"hidden\">",
+			"pb-step-text",
+			".pb-step-text",
+			"pb-",
+			"pb-steps",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"5\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"4\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"3\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"2\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"1\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"2\" required>",
+			"class=\"form-check-input position-static\" type=\"radio\" value=\"1\" required>",
+			"=> (int) input1($",
+			"input2",
+			"input1",
+			"QA5",
+			"for=\"kajian\"",
+			"<div class=\"col-sm-6 col-md-4\">",
+			"",
+			"card-primary",
+			"$user",
+			"",
+			"listFaculty",
+			"dataFaculty",
+			"fa-dot-circle text-primary",
+			"fa-circle text-primary",
+			"T20",
+			"003163",
+			"modul=pentadbir&amp;menu=pemilihan",
+			"modul=pentadbir&amp;menu=",
+			"modul=pentadbir&amp;menu=pengalaman",
+			"modul=pentadbir&amp;menu",
+			"dataBank",
+			"$dataNews",
+			"listEduHigh",
+			"listEduLow",
+			"dataakademik",
+			"required>",
+			"$dataMarital",
+			"$dataReligion",
+			"pentadbiran&amp;menu=dataperibadi",
+			"luprogram",
+			"assets/imgs/profile/",
+			"PJJC",
+			"PJJ_",
+			"<td>DIPLOMA PEMBANGUNAN MANUSIA<small class=\"text-muted\"><br>BACELOR SAINS PEMBANGUNAN SUMBER MANUSIA (BSPSM)</small></td>",
+			"PROGRAM PJJ KEMASUKAN SESI PERTAMA 2020/2021",
+			"<a class=\"btn btn-primary btn-xs\" href=\"\" role=\"button\" data-toggle=\"modal\" data-target=\"#modal-lg\" title=\"Maklumat Kemasukan\"><i class=\"fas fa-info fa-fw\"></i></a>",
+			"profile",
+			"./webfonts/",
+			"url(../webfonts/",
+			"url(../font/",
+			"url(webfonts/",
+			"",
+			"tahunAkhir",
+			"tahunMula",
+			"tempoh",
+			"for ($a = $bulanMula; $a <= $bulanAkhir; $a++):",
+			"for ($a = $tahunMula; $a <= $tahunAkhir; $a++):",
+			"for ($i = $tahunMula; $i <= $tahunAkhir; $i++):",
+			"for ($i = $bulanMula; $i <= $bulanAkhir; $i++):",
+			"for ($i = $bulanMula; $i <= ($bezaBulan + 1); $i++):",
+			"for ($i = $bulanMula; $i <= $bezaBulan; $i++):",
+			"tempoh",
+			"input1",
+			"listCapai",
+			"dataCapai",
+			"listData",
+			"col-md-8",
+			"col-md-4",
+			"class=\"fas fa-",
+			"class=\"fas fa-stack",
+			"<a href=\"detail.html\" class=\"btn btn-warning btn-sm\">More Info</a>",
+			"modul=masuk",
+			"modul=fail",
+			"$t->",
+			"tmp/info.php",
+			"module=profile&menu=register"
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 28.0
+	},
+	"input":
+	{
+		"height": 63.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.SFTP":
+	{
+		"height": 138.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.SublimeLinter Messages":
+	{
+		"height": 134.0
+	},
+	"output.doc":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.mdpopups":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"output.sftp":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "Studio Booking.sublime-project",
+	"replace":
+	{
+		"height": 52.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 500.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 380.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 287.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
